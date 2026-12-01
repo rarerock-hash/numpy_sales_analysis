@@ -1,0 +1,11 @@
+# Встановлення бібліотеки NumPy
+python -m pip install numpy
+
+# Оновлення pip
+pip install --upgrade pip
+
+# Збереження списку встановлених бібліотек
+python -m pip freeze > requirements.txt
+
+# Запуск програми
+python main.py
